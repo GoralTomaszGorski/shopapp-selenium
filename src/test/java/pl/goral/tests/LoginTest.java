@@ -14,19 +14,27 @@ import static pl.goral.generators.UserGenerator.getRandomUser;
 @Slf4j
 public class LoginTest extends AbstractTest {
 
+    /**
+     * Test prawidłowego logowania użytkownika
+     * Weryfikuje pełny przepływ: rejestracja nowego użytkownika -> logowanie -> weryfikacja stanu zalogowania
+     */
     @Test
     public void shouldSuccessfullyLogin() {
-        // given
+        // given - przygotowanie: tworzenie losowego użytkownika i jego rejestracja
         RegisterRequestDto user = getRandomUser();
         RegisterApi.register(user);
 
-        // when + then
+        // when + then - działanie i weryfikacja: logowanie i sprawdzenie poprawności
         new LoginPage(driver)
                 .openPage()
                 .attemptLogin(user.getUsername(), user.getPassword(), LoggedInHomePage.class)
                 .verifyIsLoaded(user.getFirstName(), user.getEmail());
     }
 
+    /**
+     * Test nieprawidłowego logowania
+     * Weryfikuje czy system prawidłowo obsługuje błędne dane logowania
+     */
     @Test
     public void shouldShowAlertOfInvalidCredentials() {
         new LoginPage(driver)
