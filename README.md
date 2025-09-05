@@ -1,11 +1,13 @@
 # ShopApp End-to-End Testing Suite
 
-![Java](https://img.shields.io/badge/Java-21-blue)
+![Java](https://img.shields.io/badge/Java-17-blue)
 ![Selenium](https://img.shields.io/badge/Selenium-4.30.0-brightgreen)
 ![Allure](https://img.shields.io/badge/Allure-2.20.1-purple)
 ![JUnit 5](https://img.shields.io/badge/JUnit_5-5.9.3-red)
 
-This repository contains an automated **end-to-end test suite** for the full-stack web application **ShopApp**, written in **Java 21** using **Selenium WebDriver**, **JUnit 5**, and **Allure Reports**. It integrates **backend API testing via OkHttp** and performs **cross-browser testing** via **Selenium Grid**.
+**🇵🇱 [Dokumentacja w języku polskim / Polish Documentation](README_PL.md)**
+
+This repository contains an automated **end-to-end test suite** for the full-stack web application **ShopApp**, written in **Java 17** using **Selenium WebDriver**, **JUnit 5**, and **Allure Reports**. It integrates **backend API testing via OkHttp** and performs **cross-browser testing** via **Selenium Grid**.
 
 These tests ensure that key user flows work correctly and that the frontend and backend remain consistent.
 

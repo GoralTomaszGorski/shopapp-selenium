@@ -25,7 +25,7 @@ public class LoggedInHeader extends BasePage {
 
     public LoginPage clickLogout() {
         wait.until(driver -> driver.findElements(By.cssSelector("nav button")).size() == 2);
-        driver.findElements(By.cssSelector("nav button")).getFirst().click();
+        driver.findElements(By.cssSelector("nav button")).get(0).click();
         return new LoginPage(driver);
     }
 
